@@ -10,7 +10,7 @@ Informatics Student | Fullstack Developer | Machine Learning Enthusiast
 - 💻 Currently focusing on Laravel & Next.js
 - 🌱 Learning Machine Learning and Data Science
 - 🔍 Interested in Backend Development & AI
-- 📫 Contact: your-email@example.com
+- 📫 Contact: ramdhanadhika1511@gmail.com
 
 ## 🛠 Tech Stack
 
